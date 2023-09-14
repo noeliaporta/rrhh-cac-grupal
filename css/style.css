@@ -72,13 +72,14 @@ footer {
 .MenuHeader {
     padding: 10px;
     display: flex;
-    text-align: center;
-}
+    }
 
 .MenuHeader li {
-    display: inline-block;
     border-bottom: solid #000;
     text-decoration: none;
     border-style: groove;
     padding: 0 10px;
+}
+.MenuHeader a {
+    text-decoration: none;
 }
