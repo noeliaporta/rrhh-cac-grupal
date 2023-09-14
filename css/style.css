@@ -20,7 +20,7 @@ h1 {
     font-size: x-large;
 }
 h2{
-    color: #301010;
+    color: #310303;
     text-align: center;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-size:larger;
@@ -69,3 +69,16 @@ footer {
     text-align: center;    
 }
 
+.MenuHeader {
+    padding: 10px;
+    display: flex;
+    text-align: center;
+}
+
+.MenuHeader li {
+    display: inline-block;
+    border-bottom: solid #000;
+    text-decoration: none;
+    border-style: groove;
+    padding: 0 10px;
+}
