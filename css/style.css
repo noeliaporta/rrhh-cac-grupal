@@ -6,13 +6,14 @@ background: linear-gradient(to bottom, #043c53, #FFFFFF);
     text-align:justify;
 }
 header{
+    margin-bottom: 0.5em;
     background-color: #e9e9e9;
     color: rgb(136, 133, 133);
     width: 960px;
     height: 68;
     margin-left: auto;
     margin-right: auto;
-    }
+        }
 #logo{
     width: 150px;
     height: 68px;
@@ -34,35 +35,33 @@ h3{
     color: #0a021b;
     text-align: center;
 }
+#ContenidoHome{
+    width: 960px;
+    height: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1px; 
+}
 .imagen img {
     width: 50%;
     margin-top: 1%;
-    align-items: center;
     max-width: 100%; /* Asegurar que la imagen no sea más ancha que el contenedor */
     max-height: 100%; /* Asegurar que la imagen no sea más alta que el contenedor */
-    margin-top: 1%;
+    margin-top: 0.5px;
+    box-sizing: border-box;
 }
 /* Estilo para centrar la imagen */
-.imagen {
-    display: flex;
-    justify-content: center; /* Centrar horizontalmente */
-    align-items: center; /* Centrar verticalmente */
-    height: 40vh; /* Ajustar la altura según tus necesidades */
-    padding: 25px;
-}
-
 footer {
+    width: 960px;
+    height: 800px;
     text-align: center;
     background-color: rgb(235, 224, 224);
-    padding: 1px;
     font-family: Verdana;
-    width: 1024px;
-    height: 50px;
+    height: 60px;
     margin-left: auto;
     margin-right: auto;
     margin-top: 10px;
-   }
- 
+} 
 #Menu{
     margin: 10px;
     text-align: center;
@@ -114,7 +113,9 @@ footer {
 .LoginUser #NombreUsuario{
     align-items: flex-start;
     margin-block: auto;
-    margin-right: 0.5em;
+    height: 40px;
+    width: 40px;
+    display: inline-flex;
 }
 
 .LoginUser #Contrasenia {
@@ -123,9 +124,10 @@ footer {
     margin-block: auto;
     margin-right: 0.5em;  
 }
-
-.FormBuscar{
-    padding: 1;
+.BusquedaUsuario{
+    justify-content: center;
+    align-items: center;
+    text-align: center;    
 }
 .MenuIzq{
     display: block;
