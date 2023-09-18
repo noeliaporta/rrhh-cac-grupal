@@ -9,14 +9,20 @@
     <body>
 
     <!--header inicio-->
-    <header>
-              <div id="logo">
-                <img src="/img/Logo.JPG" > </img>
-              </div>  
-    </header>
-
+    <nav>
+        <header>
+            <div id="logo"><img src="/img/Logo.JPG" > </img></div>  
+       <!--botonera opciones-->      
+            <nav id="BotoneraPrincipal">
+              <ul>
+                  <li><span><a href="/index.html">Home</a></span></li>
+                  <li><a href="pages/contacto.html">Contacto</a></li>
+               </ul>
+            </nav>
+            </header>
+       
     <div class="Usuarios">
-        <form method="post" target="_blank" value="datos">
+        <form class="FormBuscar" method="post" target="_blank" value="datos">
             <fieldset class="BusquedaUsuario">
                 <legend> <b>Datos para buscar</b></legend><br>
                 <label for="apellido" name="Apellido" id="Apellido">Apellido</label>
@@ -30,12 +36,34 @@
             </fieldset>
         </form>
     </div>  
-           
-        <div>
-            <footer>
-                trabajo integrador grupo 16
-              </footer>
-        </div>    
-    </body>
+
+<!--Menu contenedor de opciones para lateral Izquierdo-->
+
+<div class="UsuariosFiltrados"> 
+
+    <!--Menu contenedor del perfil del usuario filtrado -->  
+<section id="UsuarioCV">
+    <div class=" MenuIzq">
+        <p>Aca aparece el nombre</p>   
+        <img id="ImgUser" src="/img/userIMG.jpg"></img>     
+    </div>
+<article id="UsuarioCV">
+    <h1>bloque contenido datos de CV del usuario</h1><br>
+    <p>descripcion del CV</p>
+</article>
+
+</section>
+
+</div>   
+  
+<!--Footer web-->
+<footer>
+    <div>
+        <p>trabajo integrador Codo a Codo - comision 25316 </p>
+        <p>Grupo nro 16</p>
+    </div>
+</footer>
+    </footer>
+  </body>
     
 </html>
