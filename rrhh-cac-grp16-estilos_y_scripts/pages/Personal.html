@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--<link rel="icon" href="/ico/weed.ico" type="image/x-icon">!-->
+        <title>Login</title>
+        <link rel="stylesheet" type="text/css" href="/css/style.css">
+    </head>   
+    <body>
+
+    <!--header inicio-->
+    <nav>
+        <header>
+            <div id="logo"><img src="/img/Logo.JPG" > </img></div>  
+       <!--botonera opciones-->      
+            <nav id="BotoneraPrincipal">
+              <ul>
+                  <li><span><a href="/index.html">Home</a></span></li>
+                  <li><a href="/pages/Contacto.html">Contacto</a></li>
+               </ul>
+            </nav>
+            </header>
+       
+        </div> 
+     </header>
+
+    <div class="Usuarios">
+        <form class="FormBuscar" method="post" target="_blank" value="datos">
+            <fieldset class="BusquedaUsuario">
+                <!--<legend>buscar</legend>-->
+                <label for="apellido" name="Apellido" id="Apellido">Apellido</label>
+                <input type="text" name="Apellido" id="Apellido"><br>
+                <label for="nombre" name="Nombre" id="Nombre">Nombre</label>
+                <input type="text" name="Nombre" id="Nombre"><br><br>
+                <label for="dni">DNI</label>
+                <input type="text" name="NroDni" id="NroDni"><br><br>
+                <label for="dni">Nro Legajo</label>
+                <input type="number" name="NroLegajo" id="NroLegajo"><br><br>           
+            </fieldset>
+        </form>
+    </div>  
+
+<!--Menu contenedor de opciones para lateral Izquierdo-->
+
+<div class="UsuariosFiltrados"> 
+
+    <!--Menu contenedor del perfil del usuario filtrado -->  
+<section id="UsuarioCV">
+    <div class=" MenuIzq">
+        <p>Nombre y Appellido</p>   
+        <img id="ImgUser" src="/img/userIMG.jpg"></img> 
+        <label > Experiencia Laboral</label>
+        <a download="DescargarCV" href="/files/perfilcv.txt">DescargarCV</a>  
+    </div>
+<article id="UsuarioCV">
+    <h1>bloque contenido datos de CV del usuario</h1><br>
+    <p>descripcion del CV</p>
+</article>
+
+</section>
+
+</div>   
+  
+<!--Footer web-->
+<footer>
+        <p>trabajo integrador Codo a Codo - comision 25316 </p>
+        <p>Grupo nro 16</p>
+    </footer>
+
+</body>
+    
+</html>
