@@ -23,4 +23,5 @@ function cargarTramites() {
             console.error('Error:', error);
         });
 }
-cargarTramites()
+// cargarTramites()
+document.getElementById('apiGAA').addEventListener('click', cargarTramites);
