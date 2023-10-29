@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html>
     <head>
         <meta charset="UTF-8">
@@ -17,6 +18,7 @@
               <ul>
                   <li><span><a href="/index.html">Home</a></span></li>
                   <li><a href="pages/contacto.html">Contacto</a></li>
+                  <li><a href="../js/accesAPI.js">API GAA</a></li>
                </ul>
             </nav>
             </header>
@@ -57,7 +59,46 @@
 </section>
 
 </div>   
-  
+
+
+<h1>Preguntas y Respuestas</h1>
+
+    <h2>Preguntas:</h2>
+    <ul id="lista-preguntas">
+        <li>1. ¿Por qué elegiste nuestra empresa?</li>
+        <li>2. ¿Qué área/s son de tu interes?</li>
+        <li>3. ¿Qué hobbys tienes?</li>
+    </ul>
+
+    <form id="respuestas-form">
+        <label for="respuestas">Respuestas:</label>
+        <textarea id="respuestas" name="respuestas" rows="4" required></textarea>
+        <br>
+        <button type="button" id="enviar-respuestas">Enviar Respuestas</button>
+    </form>
+
+    <a href="#" download="respuestas.txt" id="descargar-txt" style="display: none;">Descargar Respuestas en TXT</a>
+
+    <script>
+        const respuestasForm = document.getElementById('respuestas-form');
+        const respuestasTextarea = document.getElementById('respuestas');
+        const descargarTxtLink = document.getElementById('descargar-txt');
+
+        respuestasForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const respuestas = respuestasTextarea.value;
+        
+            // Crea un objeto Blob para las respuestas y descárgalo como un archivo TXT
+            const blob = new Blob([respuestas], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            descargarTxtLink.href = url;
+            descargarTxtLink.style.display = 'block';
+        });
+        
+    </script>
+
+
+
 <!--Footer web-->
 <footer>
         <p>trabajo integrador Codo a Codo - comision 25316 </p>
