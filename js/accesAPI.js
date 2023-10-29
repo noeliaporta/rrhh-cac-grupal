@@ -1,9 +1,9 @@
-const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
+// const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
 const apiUrl = 'https://api.gobiernoabierto.gob.ar/api/v2/tramites';
-const fullUrl = proxyUrl + apiUrl;
+// const fullUrl = proxyUrl + apiUrl;
 
 function cargarTramites() {
-    fetch(fullUrl)
+    fetch(apiUrl)
         .then(response => {
             if (!response.ok) {
                 throw new Error('Error al realizar la solicitud');
