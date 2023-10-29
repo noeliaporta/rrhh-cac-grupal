@@ -81,11 +81,11 @@ h3{
     }
 }
 
-/* Aplicar la animación a la imagen */
+/* Aplicar la animación a la imagen
 #imagen img {
-    animation: rotateAndMove 5s linear infinite; /* Rotar y mover cada 5 segundos */
+    animation: rotateAndMove 5s linear infinite; /* Rotar y mover cada 5 segundos 
     -webkit-animation: rotateAndMove 5s linear infinite;
-}
+} */
 
 #logo img, #imagen img {
     transition: filter 0.3s ease; 
