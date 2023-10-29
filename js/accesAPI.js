@@ -23,3 +23,4 @@ function cargarTramites() {
             console.error('Error:', error);
         });
 }
+cargarTramites()
