@@ -70,7 +70,7 @@ body {
         text-decoration:  none;
         background-color:rgb(248, 244, 244);  
         }
-    
+    /*efecto sobre el boton le cambia el color al posar sobre el*/ 
     #BotoneraPrincipal a:hover {
         background-color:rgb(248, 244, 244) ;
         color: #013011;
