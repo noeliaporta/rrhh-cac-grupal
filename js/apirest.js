@@ -1,4 +1,5 @@
 // Función para cargar usuarios desde la API
+document.addEventListener("DOMContentLoaded", function () {
 async function cargarUsuarios() {
     const selectUsuarios = document.getElementById('userList');
     
