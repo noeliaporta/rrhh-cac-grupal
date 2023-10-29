@@ -3,7 +3,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <!--<link rel="icon" href="/ico/weed.ico" type="image/x-icon">!-->
-        <title>Login</title>
+        <title>Remuneraciones</title>
         <link rel="stylesheet" type="text/css" href="/css/remuneraciones.css">
     <body>
     <!--header inicio-->
@@ -36,7 +36,17 @@
             <img id="Planilla_compensaciones_porcentaje" src="/img/Tabla Compensaciones por objetivos porcentaje.png">
             <img id="Planilla_compensaciones_montos" src="/img/Tabla Compensaciones por objetivos montos.png">
         </div>
-
+        <div>
+            <button id="cargar-button">Cargar Trámites</button>
+            <ul id="tramites-list"></ul>
+    
+            <script src="scrptt.js"></script>
+    
+            <script>
+                const cargarButton = document.getElementById('cargar-button');
+                cargarButton.addEventListener('click', cargarTramites);
+            </script>
+        </div>
         <!--Footer-->
         <footer>
             <!--Escala salarial -->  
