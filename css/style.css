@@ -20,6 +20,14 @@ header{
     height: 68px;
     float: left;
 }
+#logo img {
+    transition: color 0.3s ease; /* Transición de color de 0.3 segundos */
+}
+
+#logo img:hover {
+    filter: brightness(1.5); /* Cambiar el brillo al pasar el mouse */
+}
+
 h1 {
     color: #001608;
     text-align: center;
@@ -60,6 +68,14 @@ h3{
     justify-content: center; /* Centra horizontalmente */
     align-items: center; /* Centra verticalmente */
 }
+
+/* #logo img, #imagen img {
+    transition: filter 0.3s ease; 
+}
+
+#logo img:hover, #imagen img:hover {
+    filter: brightness(1.5); 
+} */
 
 /* Estilo para centrar la imagen */
 footer {
