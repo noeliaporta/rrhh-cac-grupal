@@ -69,7 +69,7 @@ h3{
     align-items: center; /* Centra verticalmente */
 }
 
-@keyframes rotateAndMove {
+/* @keyframes rotateAndMove {
     0% {
         transform: rotate(0deg) translate(0);
     }
@@ -79,7 +79,7 @@ h3{
     100% {
         transform: rotate(360deg) translate(0);
     }
-}
+} */
 
 /* Aplicar la animación a la imagen
 #imagen img {
