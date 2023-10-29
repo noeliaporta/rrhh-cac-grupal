@@ -24,4 +24,4 @@ function cargarTramites() {
         });
 }
 // cargarTramites()
-document.getElementById('apiGAA').addEventListener('click', cargarTramites);
+document.getElementById('apiGAA').addEventListener('click', cargarTramites());
